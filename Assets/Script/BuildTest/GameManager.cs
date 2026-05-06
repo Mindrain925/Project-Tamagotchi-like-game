@@ -69,7 +69,7 @@ public class GameManager : MonoBehaviour
     }
 
     // --- [ UI 업데이트 함수 ] ---
-    private void UpdateUI()
+    public void UpdateUI()
     {
         if (energyText != null) 
             energyText.text = $"Energy: {currentEnergy} / {maxEnergy}";
